@@ -49,7 +49,7 @@
                         android:layout_weight="1"
                         android:gravity="center"
                         android:background="@null"
-                        android:text="Глиф-Студия"
+                        android:text="Estudio LED"
                         android:textColor="@color/text_white"
                         android:textSize="13sp"
                         android:fontFamily="sans-serif-medium"
@@ -63,7 +63,7 @@
                         android:layout_weight="1"
                         android:gravity="center"
                         android:background="@null"
-                        android:text="Настройки"
+                        android:text="Ajustes"
                         android:textColor="@color/text_muted"
                         android:textSize="13sp"
                         android:fontFamily="sans-serif-medium"
@@ -122,19 +122,19 @@
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
                             android:layout_marginEnd="12dp"
-                            android:text="Локальный аудио-движок"
+                            android:text="Motor de audio local"
                             android:textColor="@color/text_white"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium" />
 
-                        <com.antigravity.pulselight.ModernSwitch
+                        <com.pulsecontrol.gt3.ModernSwitch
                             android:id="@+id/switch_audio_engine"
                             android:layout_width="48dp"
                             android:layout_height="28dp" />
                     </LinearLayout>
 
                     <!-- Moment 1: 1:1 Awakening Halo Hardware Replica -->
-                    <com.antigravity.pulselight.RealmeGlyphView
+                    <com.pulsecontrol.gt3.RealmeGlyphView
                         android:id="@+id/glyph_vector_view"
                         android:layout_width="match_parent"
                         android:layout_height="224dp" />
@@ -146,7 +146,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
                         android:gravity="center"
-                        android:text="Нажмите на сегменты макета для проверки подсветки"
+                        android:text="Toca el panel trasero para probar la luz LED"
                         android:textColor="@color/text_muted"
                         android:textSize="12sp"
                         android:fontFamily="sans-serif" />
@@ -164,7 +164,7 @@
                         android:visibility="visible">
 
                         <!-- Calibrated Hardware Color Matrix (3x5) -->
-                        <com.antigravity.pulselight.ColorSliderView
+                        <com.pulsecontrol.gt3.ColorSliderView
                             android:id="@+id/color_slider_view"
                             android:layout_width="match_parent"
                             android:layout_height="128dp" />
@@ -177,7 +177,7 @@
                             android:layout_marginTop="12dp"
                             android:gravity="center"
                             android:background="@drawable/bg_button_dark"
-                            android:text="Свой цвет"
+                            android:text="Color personalizado"
                             android:textColor="@color/text_white"
                             android:textSize="13sp"
                             android:fontFamily="sans-serif-medium"
@@ -194,7 +194,7 @@
                             android:gravity="center_horizontal"
                             android:layout_marginTop="12dp">
 
-                            <com.antigravity.pulselight.ColorWheelView
+                            <com.pulsecontrol.gt3.ColorWheelView
                                 android:id="@+id/custom_color_wheel"
                                 android:layout_width="224dp"
                                 android:layout_height="224dp"
@@ -212,12 +212,12 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Перелив Rainbow"
+                                    android:text="Efecto arcoíris"
                                     android:textColor="@color/text_white"
                                     android:textSize="14sp"
                                     android:fontFamily="sans-serif-medium" />
 
-                                <com.antigravity.pulselight.ModernSwitch
+                                <com.pulsecontrol.gt3.ModernSwitch
                                     android:id="@+id/switch_rainbow"
                                     android:layout_width="48dp"
                                     android:layout_height="28dp" />
@@ -253,7 +253,7 @@
                                     android:id="@+id/tag_bluetooth_delay"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Синхронизация Bluetooth"
+                                    android:text="Sincronización Bluetooth"
                                     android:textColor="@color/text_white"
                                     android:textSize="15sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -263,13 +263,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Компенсация задержки беспроводного звука"
+                                    android:text="Compensa el retraso del audio inalámbrico"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_bluetooth_delay"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -294,7 +294,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Задержка подсветки"
+                                    android:text="Retraso de la luz"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif" />
@@ -303,7 +303,7 @@
                                     android:id="@+id/tv_bluetooth_delay_value"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="150 мс"
+                                    android:text="150 ms"
                                     android:textColor="@color/text_white"
                                     android:textSize="13sp"
                                     android:fontFamily="monospace"
@@ -348,7 +348,7 @@
                                 android:id="@+id/tag_presets"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Пресеты"
+                                android:text="Presets"
                                 android:textColor="@color/text_white"
                                 android:textSize="15sp"
                                 android:fontFamily="sans-serif-medium" />
@@ -381,7 +381,7 @@
                                 android:background="@drawable/bg_button_dark"
                                 android:paddingStart="12dp"
                                 android:paddingEnd="12dp"
-                                android:text="Экспорт"
+                                android:text="Exportar"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -397,7 +397,7 @@
                                 android:background="@drawable/bg_button_dark"
                                 android:paddingStart="12dp"
                                 android:paddingEnd="12dp"
-                                android:text="Импорт"
+                                android:text="Importar"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -413,7 +413,7 @@
                                 android:background="@drawable/bg_pill_lime"
                                 android:paddingStart="12dp"
                                 android:paddingEnd="12dp"
-                                android:text="+ Пресет"
+                                android:text="+ Preset"
                                 android:textColor="@color/text_black"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -450,7 +450,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginEnd="8dp"
-                                android:text="Встроенный"
+                                android:text="Integrado"
                                 android:textColor="@color/text_muted"
                                 android:textSize="12sp"
                                 android:fontFamily="monospace" />
@@ -479,7 +479,7 @@
                             android:id="@+id/tag_detection_decay"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Детекция и затухание"
+                            android:text="Detección y decaimiento"
                             android:textColor="@color/text_white"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium" />
@@ -496,7 +496,7 @@
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
-                                android:text="Чувствительность удара"
+                                android:text="Sensibilidad al ritmo"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="13sp"
                                 android:fontFamily="sans-serif" />
@@ -554,7 +554,7 @@
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
-                                android:text="Время затухания вспышки"
+                                android:text="Tiempo de decaimiento"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="13sp"
                                 android:fontFamily="sans-serif" />
@@ -577,7 +577,7 @@
                                 android:id="@+id/tv_decay_value"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="40 мс"
+                                android:text="40 ms"
                                 android:textColor="@color/text_white"
                                 android:textSize="13sp"
                                 android:fontFamily="monospace"
@@ -622,7 +622,7 @@
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
-                                android:text="Спектр частот"
+                                android:text="Espectro de frecuencias"
                                 android:textColor="@color/text_white"
                                 android:textSize="15sp"
                                 android:fontFamily="sans-serif-medium" />
@@ -653,7 +653,7 @@
                                 android:layout_marginEnd="8dp"
                                 android:gravity="center"
                                 android:background="@drawable/bg_pill_lime"
-                                android:text="Автокалибровка"
+                                android:text="Autocalibrar"
                                 android:textColor="@color/text_black"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -668,7 +668,7 @@
                                 android:layout_marginEnd="8dp"
                                 android:gravity="center"
                                 android:background="@drawable/bg_button_dark"
-                                android:text="Рандом"
+                                android:text="Aleatorio"
                                 android:textColor="@color/text_white"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -682,7 +682,7 @@
                                 android:layout_weight="0.85"
                                 android:gravity="center"
                                 android:background="@drawable/bg_button_dark"
-                                android:text="Сброс"
+                                android:text="Restablecer"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -706,7 +706,7 @@
                                 android:layout_marginEnd="8dp"
                                 android:gravity="center"
                                 android:background="@drawable/bg_pill_dark"
-                                android:text="Быстрый"
+                                android:text="Rápido"
                                 android:textColor="@color/text_white"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -721,7 +721,7 @@
                                 android:layout_marginEnd="8dp"
                                 android:gravity="center"
                                 android:background="@drawable/bg_pill_dark"
-                                android:text="Глубокий"
+                                android:text="Profundo"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -760,7 +760,7 @@
                                 android:layout_marginEnd="8dp"
                                 android:gravity="center"
                                 android:background="@drawable/bg_pill_dark"
-                                android:text="Узкий · 4 полосы"
+                                android:text="Estrecho · 4 bandas"
                                 android:textColor="@color/text_white"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -775,7 +775,7 @@
                                 android:layout_marginEnd="8dp"
                                 android:gravity="center"
                                 android:background="@drawable/bg_pill_dark"
-                                android:text="Широкий · 12 полос"
+                                android:text="Amplio · 12 bandas"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -797,7 +797,7 @@
                         </LinearLayout>
 
                         <!-- Custom Spectrum Visualizer -->
-                        <com.antigravity.pulselight.SpectrumVisualizerView
+                        <com.pulsecontrol.gt3.SpectrumVisualizerView
                             android:id="@+id/studio_spectrum_visualizer"
                             android:layout_width="match_parent"
                             android:layout_height="144dp"
@@ -819,7 +819,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Обновление графика"
+                                    android:text="Actualización del gráfico"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif" />
@@ -847,7 +847,7 @@
                                     android:id="@+id/tv_diagram_interval_val"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="10 мс"
+                                    android:text="10 ms"
                                     android:textColor="@color/text_white"
                                     android:textSize="12sp"
                                     android:fontFamily="monospace"
@@ -887,7 +887,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Масштаб графика"
+                                    android:text="Escala del gráfico"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif" />
@@ -959,7 +959,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Быстрые комбинации"
+                                    android:text="Combinaciones rápidas"
                                     android:textColor="@color/text_white"
                                     android:textSize="14sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -982,7 +982,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="4dp"
-                                android:text="Готовые раскладки подсветки по 4 полосам частот"
+                                android:text="Patrones de luz listos para 4 bandas de frecuencia"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif" />
@@ -1019,12 +1019,12 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Полоса активна"
+                                    android:text="Banda activa"
                                     android:textColor="@color/text_white"
                                     android:textSize="14sp"
                                     android:fontFamily="sans-serif-medium" />
 
-                                <com.antigravity.pulselight.ModernSwitch
+                                <com.pulsecontrol.gt3.ModernSwitch
                                     android:id="@+id/switch_band_enabled"
                                     android:layout_width="48dp"
                                     android:layout_height="28dp" />
@@ -1040,7 +1040,7 @@
                                     android:id="@+id/tv_selected_band_title"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Полоса Sub 20-80 Гц"
+                                    android:text="Banda Sub 20-80 Hz"
                                     android:textColor="@color/text_white"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -1086,7 +1086,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Усиление выбранной полосы"
+                                    android:text="Ganancia de la banda"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
@@ -1132,7 +1132,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Порог срабатывания"
+                                    android:text="Umbral de activación"
                                     android:textColor="@color/text_white"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -1171,7 +1171,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="4dp"
-                                android:text="Белая линия на столбе задает уровень срабатывания"
+                                android:text="La línea blanca define el nivel de disparo"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif" />
@@ -1211,7 +1211,7 @@
                                         android:layout_width="0dp"
                                         android:layout_height="wrap_content"
                                         android:layout_weight="1"
-                                        android:text="Паттерн зоны для полосы"
+                                        android:text="Patrón de zona para la banda"
                                         android:textColor="@color/text_white"
                                         android:textSize="13sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -1234,7 +1234,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Какие сегменты глифа загораются при пике этой частоты"
+                                    android:text="Qué segmentos LED se encienden con el pico de esta frecuencia"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
@@ -1247,7 +1247,7 @@
                                     android:layout_marginTop="12dp"
                                     android:gravity="center"
                                     android:background="@drawable/bg_pill_dark"
-                                    android:text="Выкл · без подсветки"
+                                    android:text="Apagado · sin luz"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif-medium"
@@ -1269,7 +1269,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Верх"
+                                        android:text="Arriba"
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1284,7 +1284,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Низ"
+                                        android:text="Abajo"
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1299,7 +1299,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Лево"
+                                        android:text="Izq."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1313,7 +1313,7 @@
                                         android:layout_weight="1"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Право"
+                                        android:text="Der."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1336,7 +1336,7 @@
                                         android:layout_marginEnd="8dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Верх + Низ"
+                                        android:text="Arriba + Abajo"
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1350,7 +1350,7 @@
                                         android:layout_weight="1"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Лево + Право"
+                                        android:text="Izq. + Der."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1373,7 +1373,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Верх+Л"
+                                        android:text="Arr.+Izq."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1388,7 +1388,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Верх+П"
+                                        android:text="Arr.+Der."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1403,7 +1403,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Низ+Л"
+                                        android:text="Ab.+Izq."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1417,7 +1417,7 @@
                                         android:layout_weight="1"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Низ+П"
+                                        android:text="Ab.+Der."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1440,7 +1440,7 @@
                                         android:layout_marginEnd="8dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Верх / Низ"
+                                        android:text="Arr. / Ab."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1454,7 +1454,7 @@
                                         android:layout_weight="1"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Лево / Право"
+                                        android:text="Izq. / Der."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1477,7 +1477,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Верх / Л"
+                                        android:text="Arr. / Izq."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="11sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1492,7 +1492,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Верх / П"
+                                        android:text="Arr. / Der."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="11sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1507,7 +1507,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Низ / Л"
+                                        android:text="Ab. / Izq."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="11sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1521,7 +1521,7 @@
                                         android:layout_weight="1"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Низ / П"
+                                        android:text="Ab. / Der."
                                         android:textColor="@color/text_secondary"
                                         android:textSize="11sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1537,7 +1537,7 @@
                                     android:layout_marginTop="8dp"
                                     android:gravity="center"
                                     android:background="@drawable/bg_pill_dark"
-                                    android:text="Случайная глифа"
+                                    android:text="Segmento aleatorio"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif-medium"
@@ -1552,7 +1552,7 @@
                                     android:layout_marginTop="8dp"
                                     android:gravity="center"
                                     android:background="@drawable/bg_pill_dark"
-                                    android:text="Случайный паттерн"
+                                    android:text="Patrón aleatorio"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif-medium"
@@ -1567,7 +1567,7 @@
                                     android:layout_marginTop="8dp"
                                     android:gravity="center"
                                     android:background="@drawable/bg_pill_dark"
-                                    android:text="Все глифы одновременно"
+                                    android:text="Todos los LEDs a la vez"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif-medium"
@@ -1593,7 +1593,7 @@
                                         <TextView
                                             android:layout_width="wrap_content"
                                             android:layout_height="wrap_content"
-                                            android:text="Режим «Или» — случайный выбор"
+                                            android:text="Modo «O» — selección aleatoria"
                                             android:textColor="@color/text_white"
                                             android:textSize="13sp"
                                             android:fontFamily="sans-serif-medium" />
@@ -1603,13 +1603,13 @@
                                             android:layout_width="wrap_content"
                                             android:layout_height="wrap_content"
                                             android:layout_marginTop="4dp"
-                                            android:text="Вкл — выбор с шансом 50%, выкл — по очереди"
+                                            android:text="Activo: 50% azar · Desactivado: alternado"
                                             android:textColor="@color/text_secondary"
                                             android:textSize="12sp"
                                             android:fontFamily="sans-serif" />
                                     </LinearLayout>
 
-                                    <com.antigravity.pulselight.ModernSwitch
+                                    <com.pulsecontrol.gt3.ModernSwitch
                                         android:id="@+id/switch_band_or_random"
                                         android:layout_width="48dp"
                                         android:layout_height="28dp" />
@@ -1633,7 +1633,7 @@
                                         <TextView
                                             android:layout_width="wrap_content"
                                             android:layout_height="wrap_content"
-                                            android:text="Смена цвета на удар"
+                                            android:text="Cambiar color al golpe"
                                             android:textColor="@color/text_white"
                                             android:textSize="13sp"
                                             android:fontFamily="sans-serif-medium" />
@@ -1642,13 +1642,13 @@
                                             android:layout_width="wrap_content"
                                             android:layout_height="wrap_content"
                                             android:layout_marginTop="4dp"
-                                            android:text="Случайный цвет палитры при срабатывании полосы"
+                                            android:text="Color aleatorio de la paleta al activar la banda"
                                             android:textColor="@color/text_secondary"
                                             android:textSize="12sp"
                                             android:fontFamily="sans-serif" />
                                     </LinearLayout>
 
-                                    <com.antigravity.pulselight.ModernSwitch
+                                    <com.pulsecontrol.gt3.ModernSwitch
                                         android:id="@+id/switch_band_color_cycle"
                                         android:layout_width="48dp"
                                         android:layout_height="28dp" />
@@ -1668,7 +1668,7 @@
                                     android:id="@+id/tag_neo5_band_reaction"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Реакция глифа на полосу"
+                                    android:text="Reacción del anillo a la banda"
                                     android:textColor="@color/text_white"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -1677,7 +1677,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Поведение световой полосы GT Neo 5 на эту частоту"
+                                    android:text="Comportamiento del LED del GT 3 / GT Neo 5 ante esta frecuencia"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
@@ -1696,7 +1696,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Вспышка"
+                                        android:text="Destello"
                                         android:textColor="@color/text_white"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1711,7 +1711,7 @@
                                         android:layout_marginStart="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Меняет цвет"
+                                        android:text="Cambia color"
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1733,7 +1733,7 @@
                                         android:layout_marginEnd="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Вспышка + цвет"
+                                        android:text="Destello + color"
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1748,7 +1748,7 @@
                                         android:layout_marginStart="4dp"
                                         android:gravity="center"
                                         android:background="@drawable/bg_pill_dark"
-                                        android:text="Не активирует"
+                                        android:text="No activa"
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif-medium"
@@ -1756,6 +1756,88 @@
                                         android:focusable="true" />
                                 </LinearLayout>
                             </LinearLayout>
+
+                            <!-- Per-Band Custom Color Section -->
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="1dp"
+                                android:layout_marginTop="16dp"
+                                android:layout_marginBottom="12dp"
+                                android:background="@color/border_subtle" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Color de esta banda"
+                                    android:textColor="@color/text_white"
+                                    android:textSize="13sp"
+                                    android:fontFamily="sans-serif-medium" />
+
+                                <TextView
+                                    android:id="@+id/btn_info_band_color"
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:layout_marginStart="8dp"
+                                    android:gravity="center"
+                                    android:background="@drawable/bg_info_button"
+                                    android:text="i"
+                                    android:textColor="@color/text_muted"
+                                    android:textSize="12sp"
+                                    android:fontFamily="sans-serif-medium"
+                                    android:clickable="true"
+                                    android:focusable="true" />
+
+                                <View
+                                    android:layout_width="0dp"
+                                    android:layout_height="0dp"
+                                    android:layout_weight="1" />
+
+                                <TextView
+                                    android:id="@+id/tv_band_color_value"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="8dp"
+                                    android:text="Global"
+                                    android:textColor="@color/text_secondary"
+                                    android:textSize="12sp"
+                                    android:fontFamily="monospace" />
+
+                                <TextView
+                                    android:id="@+id/btn_band_color_global"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="28dp"
+                                    android:gravity="center"
+                                    android:background="@drawable/bg_pill_dark"
+                                    android:paddingStart="10dp"
+                                    android:paddingEnd="10dp"
+                                    android:text="Global"
+                                    android:textColor="@color/text_white"
+                                    android:textSize="11sp"
+                                    android:fontFamily="sans-serif-medium"
+                                    android:clickable="true"
+                                    android:focusable="true" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
+                                android:text="Asigna un color fijo a esta frecuencia o usa el color global"
+                                android:textColor="@color/text_secondary"
+                                android:textSize="12sp"
+                                android:fontFamily="sans-serif" />
+
+                            <com.pulsecontrol.gt3.ColorSliderView
+                                android:id="@+id/band_color_picker"
+                                android:layout_width="match_parent"
+                                android:layout_height="128dp"
+                                android:layout_marginTop="10dp" />
                         </LinearLayout>
                     </LinearLayout>
 
@@ -1773,7 +1855,7 @@
                             android:id="@+id/tag_glyph_time"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Длительность вспышки"
+                            android:text="Duración del destello"
                             android:textColor="@color/text_white"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium" />
@@ -1782,7 +1864,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Ограничение минимального и максимального времени свечения"
+                            android:text="Límites mínimo y máximo de encendido"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif" />
@@ -1811,7 +1893,7 @@
                                     <TextView
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
-                                        android:text="Минимальное удержание"
+                                        android:text="Retención mínima"
                                         android:textColor="@color/text_white"
                                         android:textSize="14sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -1835,13 +1917,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Гарантирует четкую вспышку без микро-моргания"
+                                    android:text="Garantiza un destello nítido sin microparpadeos"
                                     android:textColor="@color/text_muted"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_glyph_min_time"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -1864,7 +1946,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Длительность импульса"
+                                    android:text="Duración del pulso"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
@@ -1873,7 +1955,7 @@
                                     android:id="@+id/tv_glyph_min_time_val"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="50 мс"
+                                    android:text="50 ms"
                                     android:textColor="@color/text_white"
                                     android:textSize="12sp"
                                     android:fontFamily="monospace"
@@ -1927,7 +2009,7 @@
                                     <TextView
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
-                                        android:text="Максимальное свечение"
+                                        android:text="Encendido máximo"
                                         android:textColor="@color/text_white"
                                         android:textSize="14sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -1951,13 +2033,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Гасит подсветку при затянутом басе"
+                                    android:text="Apaga el LED durante graves prolongados"
                                     android:textColor="@color/text_muted"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_glyph_max_time"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -1980,7 +2062,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Предел свечения"
+                                    android:text="Límite de encendido"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
@@ -1989,7 +2071,7 @@
                                     android:id="@+id/tv_glyph_max_time_val"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="401 мс"
+                                    android:text="401 ms"
                                     android:textColor="@color/text_white"
                                     android:textSize="12sp"
                                     android:fontFamily="monospace"
@@ -2028,7 +2110,7 @@
                             android:id="@+id/tag_filter_dynamics"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Фильтрация сигнала"
+                            android:text="Filtrado de señal"
                             android:textColor="@color/text_white"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium" />
@@ -2037,7 +2119,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Комбинация алгоритмов обработки аудиопотока"
+                            android:text="Combinación de algoritmos para procesar el audio"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif" />
@@ -2066,7 +2148,7 @@
                                     <TextView
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
-                                        android:text="Детектор атак Onset"
+                                        android:text="Detector de ataques Onset"
                                         android:textColor="@color/text_white"
                                         android:textSize="14sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -2090,13 +2172,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Спектральный поток и импульсы ударных"
+                                    android:text="Flujo espectral e impactos de percusión"
                                     android:textColor="@color/text_muted"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_filter_onset"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -2132,7 +2214,7 @@
                                     <TextView
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
-                                        android:text="Гейт громкости RMS"
+                                        android:text="Puerta de volumen RMS"
                                         android:textColor="@color/text_white"
                                         android:textSize="14sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -2156,13 +2238,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Отсекает тихие участки и паузы"
+                                    android:text="Filtra tramos silenciosos y pausas"
                                     android:textColor="@color/text_muted"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_filter_loudness"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -2185,7 +2267,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Порог RMS"
+                                    android:text="Umbral RMS"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
@@ -2248,7 +2330,7 @@
                                     <TextView
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
-                                        android:text="Сглаживание FInterp"
+                                        android:text="Suavizado FInterp"
                                         android:textColor="@color/text_white"
                                         android:textSize="14sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -2272,13 +2354,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Экспоненциальная интерполяция без резких скачков"
+                                    android:text="Interpolación exponencial sin saltos bruscos"
                                     android:textColor="@color/text_muted"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_filter_finterp"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -2301,7 +2383,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Скорость реакции"
+                                    android:text="Velocidad de reacción"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
@@ -2364,7 +2446,7 @@
                                     <TextView
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
-                                        android:text="Органическая вариация"
+                                        android:text="Variación orgánica"
                                         android:textColor="@color/text_white"
                                         android:textSize="14sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -2388,13 +2470,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Микро-рандомизация порога на повторяющихся битах"
+                                    android:text="Microvariación del umbral en ritmos repetitivos"
                                     android:textColor="@color/text_muted"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_filter_variation"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -2417,7 +2499,7 @@
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
-                                    android:text="Глубина вариации"
+                                    android:text="Profundidad de variación"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
@@ -2480,7 +2562,7 @@
                                     <TextView
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
-                                        android:text="Пиковый лимитер атак"
+                                        android:text="Limitador de picos"
                                         android:textColor="@color/text_white"
                                         android:textSize="14sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -2504,13 +2586,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Ограничивает одновременное свечение зон на перегрузе"
+                                    android:text="Limita zonas simultáneas en picos muy altos"
                                     android:textColor="@color/text_muted"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_filter_limiter"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -2554,12 +2636,12 @@
                             android:id="@+id/tag_live_spectrum"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Спектр в реальном времени"
+                            android:text="Espectro en tiempo real"
                             android:textColor="@color/text_white"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium" />
 
-                        <com.antigravity.pulselight.SpectrumVisualizerView
+                        <com.pulsecontrol.gt3.SpectrumVisualizerView
                             android:id="@+id/engine_spectrum_visualizer"
                             android:layout_width="match_parent"
                             android:layout_height="112dp"
@@ -2581,7 +2663,7 @@
                             android:id="@+id/tag_device_model"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Модель устройства"
+                            android:text="Modelo de dispositivo"
                             android:textColor="@color/text_white"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium" />
@@ -2590,7 +2672,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Макет глифов и аппаратная палитра смартфона"
+                            android:text="Diseño del anillo LED y paleta de hardware"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif" />
@@ -2618,7 +2700,7 @@
                                 android:clickable="true"
                                 android:focusable="true">
 
-                                <com.antigravity.pulselight.RealmeGlyphView
+                                <com.pulsecontrol.gt3.RealmeGlyphView
                                     android:id="@+id/preview_glyph_gt5"
                                     android:layout_width="match_parent"
                                     android:layout_height="64dp"
@@ -2652,7 +2734,7 @@
                                 android:clickable="true"
                                 android:focusable="true">
 
-                                <com.antigravity.pulselight.RealmeGlyphView
+                                <com.pulsecontrol.gt3.RealmeGlyphView
                                     android:id="@+id/preview_glyph_gt_neo5"
                                     android:layout_width="match_parent"
                                     android:layout_height="64dp"
@@ -2664,7 +2746,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="8dp"
-                                    android:text="GT Neo 5"
+                                    android:text="GT 3 / GT Neo 5"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -2703,7 +2785,7 @@
                                     <TextView
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
-                                        android:text="У меня Realme GT 3"
+                                        android:text="Modo legado GT 3 (Android 13/14)"
                                         android:textColor="@color/text_white"
                                         android:textSize="14sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -2712,13 +2794,13 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:layout_marginTop="4dp"
-                                        android:text="Глобальная версия GT Neo 5 — код транзакции 70 вместо 75"
+                                        android:text="Solo firmware antiguo: usa TX 70 en vez de 75 (apagado en Android 15/16)"
                                         android:textColor="@color/text_secondary"
                                         android:textSize="12sp"
                                         android:fontFamily="sans-serif" />
                                 </LinearLayout>
 
-                                <com.antigravity.pulselight.ModernSwitch
+                                <com.pulsecontrol.gt3.ModernSwitch
                                     android:id="@+id/switch_realme_gt3"
                                     android:layout_width="48dp"
                                     android:layout_height="28dp" />
@@ -2754,7 +2836,7 @@
                                     android:id="@+id/tag_screen_mirror"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Дублирование на экран"
+                                    android:text="Espejo en pantalla"
                                     android:textColor="@color/text_white"
                                     android:textSize="15sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -2763,13 +2845,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Края черного экрана мерцают синхронно с глифами"
+                                    android:text="Los bordes de la pantalla negra brillan al ritmo del LED"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_screen_mirror"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -2779,7 +2861,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="8dp"
-                            android:text="При перевороте экраном вниз рамка дисплея подсвечивает стол. Выход по двойному нажатию"
+                            android:text="Al voltear el teléfono boca abajo, el borde ilumina la mesa. Doble toque para salir"
                             android:textColor="@color/text_muted"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif" />
@@ -2799,7 +2881,7 @@
                             android:id="@+id/tag_qs_tiles"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Плитки быстрых действий"
+                            android:text="Accesos rápidos"
                             android:textColor="@color/text_white"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium" />
@@ -2808,7 +2890,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Добавление переключателей подсветки в шторку уведомлений"
+                            android:text="Añade interruptores de luz al panel de ajustes rápidos"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif" />
@@ -2847,7 +2929,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="8dp"
-                                    android:text="Движок"
+                                    android:text="Motor"
                                     android:textColor="@color/text_white"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -2856,7 +2938,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="+ В шторку"
+                                    android:text="+ Al panel"
                                     android:textColor="@color/text_muted"
                                     android:textSize="11sp"
                                     android:fontFamily="sans-serif" />
@@ -2890,7 +2972,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="8dp"
-                                    android:text="Свечение"
+                                    android:text="Brillo"
                                     android:textColor="@color/text_white"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -2899,7 +2981,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="+ В шторку"
+                                    android:text="+ Al panel"
                                     android:textColor="@color/text_muted"
                                     android:textSize="11sp"
                                     android:fontFamily="sans-serif" />
@@ -2932,7 +3014,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="8dp"
-                                    android:text="Пульсация"
+                                    android:text="Pulso"
                                     android:textColor="@color/text_white"
                                     android:textSize="13sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -2941,7 +3023,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="+ В шторку"
+                                    android:text="+ Al panel"
                                     android:textColor="@color/text_muted"
                                     android:textSize="11sp"
                                     android:fontFamily="sans-serif" />
@@ -2960,7 +3042,7 @@
                             android:id="@+id/tag_breathe_settings"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Ритм пульсации"
+                            android:text="Ritmo de pulsación"
                             android:textColor="@color/text_white"
                             android:textSize="14sp"
                             android:fontFamily="sans-serif-medium" />
@@ -2969,7 +3051,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Настройка интервала и длительности плитки «Пульсация»"
+                            android:text="Ajusta intervalo y duración del acceso «Pulsación»"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif" />
@@ -2986,7 +3068,7 @@
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
-                                android:text="Интервал цикла"
+                                android:text="Intervalo del ciclo"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="13sp"
                                 android:fontFamily="sans-serif" />
@@ -2995,7 +3077,7 @@
                                 android:id="@+id/tv_breathe_interval_val"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="1.5 с"
+                                android:text="1.5 s"
                                 android:textColor="@color/text_white"
                                 android:textSize="13sp"
                                 android:fontFamily="monospace"
@@ -3030,7 +3112,7 @@
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
-                                android:text="Длительность свечения"
+                                android:text="Duración del brillo"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="13sp"
                                 android:fontFamily="sans-serif" />
@@ -3039,7 +3121,7 @@
                                 android:id="@+id/tv_breathe_duration_val"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="0.7 с"
+                                android:text="0.7 s"
                                 android:textColor="@color/text_white"
                                 android:textSize="13sp"
                                 android:fontFamily="monospace"
@@ -3077,7 +3159,7 @@
                             android:id="@+id/tag_theme"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Тема интерфейса"
+                            android:text="Tema de interfaz"
                             android:textColor="@color/text_white"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium" />
@@ -3086,7 +3168,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Палитра поверхностей и акцентного цвета"
+                            android:text="Paleta de superficies y color de acento"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif" />
@@ -3096,12 +3178,12 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="16dp"
-                            android:text="Поверхность"
+                            android:text="Superficie"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif-medium" />
 
-                        <com.antigravity.pulselight.ThemePaletteView
+                        <com.pulsecontrol.gt3.ThemePaletteView
                             android:id="@+id/palette_bg_color"
                             android:layout_width="match_parent"
                             android:layout_height="44dp"
@@ -3112,12 +3194,12 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="12dp"
-                            android:text="Акцент"
+                            android:text="Acento"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif-medium" />
 
-                        <com.antigravity.pulselight.ThemePaletteView
+                        <com.pulsecontrol.gt3.ThemePaletteView
                             android:id="@+id/palette_accent_color"
                             android:layout_width="match_parent"
                             android:layout_height="44dp"
@@ -3147,7 +3229,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Старый дизайн"
+                                    android:text="Diseño clásico"
                                     android:textColor="@color/text_white"
                                     android:textSize="14sp"
                                     android:fontFamily="sans-serif-medium" />
@@ -3156,13 +3238,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Классическое оформление v1.7.0 вместо нового интерфейса"
+                                    android:text="Apariencia clásica v1.7.0 en lugar de la interfaz actual"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_legacy_design"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -3179,7 +3261,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Стиль слайдеров"
+                            android:text="Estilo de controles"
                             android:textColor="@color/text_white"
                             android:textSize="14sp"
                             android:fontFamily="sans-serif-medium" />
@@ -3188,7 +3270,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Тонкие ползунки нового интерфейса или толстые из v1.7.0"
+                            android:text="Deslizadores finos actuales o gruesos de v1.7.0"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp"
                             android:fontFamily="sans-serif" />
@@ -3207,7 +3289,7 @@
                                 android:layout_marginEnd="8dp"
                                 android:gravity="center"
                                 android:background="@drawable/bg_pill_dark"
-                                android:text="Новый · тонкие"
+                                android:text="Nuevo · finos"
                                 android:textColor="@color/text_white"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -3221,7 +3303,7 @@
                                 android:layout_weight="1"
                                 android:gravity="center"
                                 android:background="@drawable/bg_pill_dark"
-                                android:text="Старый · толстые"
+                                android:text="Clásico · gruesos"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp"
                                 android:fontFamily="sans-serif-medium"
@@ -3244,7 +3326,7 @@
                             android:id="@+id/tag_modules_thresholds"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Пороги срабатывания"
+                            android:text="Umbrales de activación"
                             android:textColor="@color/text_white"
                             android:textSize="15sp"
                             android:fontFamily="sans-serif-medium" />
@@ -3273,7 +3355,7 @@
                                     <TextView
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
-                                        android:text="Минимальный порог полос"
+                                        android:text="Umbral mínimo de bandas"
                                         android:textColor="@color/text_white"
                                         android:textSize="14sp"
                                         android:fontFamily="sans-serif-medium" />
@@ -3297,13 +3379,13 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="4dp"
-                                    android:text="Пороговая отсечка частот. При выкл автокалибровка не меняет пороги"
+                                    android:text="Corte por umbral de frecuencia. Si está apagado, autocalibrar no cambia los umbrales"
                                     android:textColor="@color/text_muted"
                                     android:textSize="12sp"
                                     android:fontFamily="sans-serif" />
                             </LinearLayout>
 
-                            <com.antigravity.pulselight.ModernSwitch
+                            <com.pulsecontrol.gt3.ModernSwitch
                                 android:id="@+id/switch_engine_band_threshold"
                                 android:layout_width="48dp"
                                 android:layout_height="28dp" />
@@ -3316,7 +3398,7 @@
     </LinearLayout>
 
     <!-- Fullscreen Screen Mirroring Overlay (UNTOUCHED) -->
-    <com.antigravity.pulselight.ScreenMirrorOverlayView
+    <com.pulsecontrol.gt3.ScreenMirrorOverlayView
         android:id="@+id/screen_mirror_overlay"
         android:layout_width="match_parent"
         android:layout_height="match_parent"

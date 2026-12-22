@@ -19,7 +19,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:layout_marginEnd="12dp"
-            android:text="Параметр"
+            android:text="Parámetro"
             android:textColor="@color/text_white"
             android:textSize="15sp"
             android:fontFamily="sans-serif-medium" />
@@ -52,7 +52,7 @@
         android:textSize="13sp"
         android:fontFamily="sans-serif"
         android:lineSpacingExtra="4dp"
-        android:text="Описание параметра" />
+        android:text="Descripción del parámetro" />
 
     <TextView
         android:id="@+id/btn_info_bubble_ok"
@@ -61,7 +61,7 @@
         android:layout_marginTop="16dp"
         android:gravity="center"
         android:background="@drawable/bg_button_dark"
-        android:text="Понятно"
+        android:text="Entendido"
         android:textColor="@color/text_white"
         android:textSize="13sp"
         android:fontFamily="sans-serif-medium"

@@ -24,7 +24,7 @@
                 android:id="@+id/tv_calib_dialog_tag"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Автокалибровка"
+                android:text="Autocalibración"
                 android:textColor="@color/text_muted"
                 android:textSize="12sp"
                 android:fontFamily="sans-serif-medium" />
@@ -34,7 +34,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Адаптация под текущую музыку"
+                android:text="Adaptación a la música actual"
                 android:textColor="@color/text_white"
                 android:textSize="16sp"
                 android:fontFamily="sans-serif-medium" />
@@ -64,7 +64,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Режим замера"
+        android:text="Modo de medición"
         android:textColor="@color/text_secondary"
         android:textSize="12sp"
         android:fontFamily="sans-serif-medium" />
@@ -83,7 +83,7 @@
             android:layout_marginEnd="8dp"
             android:gravity="center"
             android:background="@drawable/bg_pill_dark"
-            android:text="Простая · 10 с"
+            android:text="Simple · 10 s"
             android:textColor="@color/text_white"
             android:textSize="13sp"
             android:fontFamily="sans-serif-medium"
@@ -97,7 +97,7 @@
             android:layout_weight="1"
             android:gravity="center"
             android:background="@drawable/bg_pill_dark"
-            android:text="Глубокая · 12 полос"
+            android:text="Profunda · 12 bandas"
             android:textColor="@color/text_white"
             android:textSize="13sp"
             android:fontFamily="sans-serif-medium"
@@ -123,7 +123,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Параметры калибровки"
+            android:text="Parámetros de calibración"
             android:textColor="@color/text_secondary"
             android:textSize="12sp"
             android:fontFamily="sans-serif-medium" />
@@ -141,12 +141,12 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginEnd="12dp"
-                android:text="Чувствительность спектра и полос"
+                android:text="Sensibilidad del espectro y bandas"
                 android:textColor="@color/text_white"
                 android:textSize="13sp"
                 android:fontFamily="sans-serif" />
 
-            <com.antigravity.pulselight.ModernSwitch
+            <com.pulsecontrol.gt3.ModernSwitch
                 android:id="@+id/switch_calib_gains"
                 android:layout_width="48dp"
                 android:layout_height="28dp" />
@@ -165,12 +165,12 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginEnd="12dp"
-                android:text="Пороги срабатывания полос"
+                android:text="Umbrales de activación de bandas"
                 android:textColor="@color/text_white"
                 android:textSize="13sp"
                 android:fontFamily="sans-serif" />
 
-            <com.antigravity.pulselight.ModernSwitch
+            <com.pulsecontrol.gt3.ModernSwitch
                 android:id="@+id/switch_calib_thresholds"
                 android:layout_width="48dp"
                 android:layout_height="28dp" />
@@ -189,12 +189,12 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginEnd="12dp"
-                android:text="Чувствительность удара"
+                android:text="Sensibilidad al ritmo"
                 android:textColor="@color/text_white"
                 android:textSize="13sp"
                 android:fontFamily="sans-serif" />
 
-            <com.antigravity.pulselight.ModernSwitch
+            <com.pulsecontrol.gt3.ModernSwitch
                 android:id="@+id/switch_calib_sens"
                 android:layout_width="48dp"
                 android:layout_height="28dp" />
@@ -213,12 +213,12 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginEnd="12dp"
-                android:text="Гейт громкости RMS"
+                android:text="Puerta de volumen RMS"
                 android:textColor="@color/text_white"
                 android:textSize="13sp"
                 android:fontFamily="sans-serif" />
 
-            <com.antigravity.pulselight.ModernSwitch
+            <com.pulsecontrol.gt3.ModernSwitch
                 android:id="@+id/switch_calib_loudness"
                 android:layout_width="48dp"
                 android:layout_height="28dp" />
@@ -237,12 +237,12 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginEnd="12dp"
-                android:text="Время затухания"
+                android:text="Tiempo de decaimiento"
                 android:textColor="@color/text_white"
                 android:textSize="13sp"
                 android:fontFamily="sans-serif" />
 
-            <com.antigravity.pulselight.ModernSwitch
+            <com.pulsecontrol.gt3.ModernSwitch
                 android:id="@+id/switch_calib_decay"
                 android:layout_width="48dp"
                 android:layout_height="28dp" />
@@ -261,12 +261,12 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginEnd="12dp"
-                android:text="Минимальное время горения"
+                android:text="Tiempo mínimo encendido"
                 android:textColor="@color/text_white"
                 android:textSize="13sp"
                 android:fontFamily="sans-serif" />
 
-            <com.antigravity.pulselight.ModernSwitch
+            <com.pulsecontrol.gt3.ModernSwitch
                 android:id="@+id/switch_calib_min_hold"
                 android:layout_width="48dp"
                 android:layout_height="28dp" />
@@ -284,7 +284,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Длительность замера"
+            android:text="Duración de la medición"
             android:textColor="@color/text_secondary"
             android:textSize="12sp"
             android:fontFamily="sans-serif-medium" />
@@ -303,7 +303,7 @@
                 android:layout_marginEnd="8dp"
                 android:gravity="center"
                 android:background="@drawable/bg_pill_dark"
-                android:text="30 с · Студийная"
+                android:text="30 s · Estudio"
                 android:textColor="@color/text_white"
                 android:textSize="13sp"
                 android:fontFamily="sans-serif-medium"
@@ -317,7 +317,7 @@
                 android:layout_weight="1"
                 android:gravity="center"
                 android:background="@drawable/bg_pill_dark"
-                android:text="60 с · Концертная"
+                android:text="60 s · Concierto"
                 android:textColor="@color/text_white"
                 android:textSize="13sp"
                 android:fontFamily="sans-serif-medium"
@@ -336,7 +336,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Что делает глубокий анализ"
+                android:text="Qué hace el análisis profundo"
                 android:textColor="@color/text_white"
                 android:textSize="13sp"
                 android:fontFamily="sans-serif-medium" />
@@ -345,7 +345,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="Выбирает 3–4 независимые роли: бас, мелодия и снейр, хай-хэты"
+                android:text="Elige 3–4 roles independientes: graves, melodía/caja y hi-hats"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp"
                 android:fontFamily="sans-serif" />
@@ -354,7 +354,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Разводит глифы по разным зонам без наложения и случайного хаоса"
+                android:text="Distribuye los LEDs en zonas sin solapamiento ni caos"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp"
                 android:fontFamily="sans-serif" />
@@ -363,7 +363,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Подбирает пороги до 200% с ограничением вспышек в секунду"
+                android:text="Ajusta umbrales hasta 200% limitando destellos por segundo"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp"
                 android:fontFamily="sans-serif" />
@@ -391,7 +391,7 @@
             android:layout_marginEnd="8dp"
             android:gravity="center"
             android:background="@drawable/bg_button_dark"
-            android:text="Отмена"
+            android:text="Cancelar"
             android:textColor="@color/text_secondary"
             android:textSize="13sp"
             android:fontFamily="sans-serif-medium"
@@ -405,7 +405,7 @@
             android:layout_weight="1.5"
             android:gravity="center"
             android:background="@drawable/bg_pill_lime"
-            android:text="Запустить замер"
+            android:text="Iniciar medición"
             android:textColor="@color/text_black"
             android:textSize="13sp"
             android:fontFamily="sans-serif-medium"

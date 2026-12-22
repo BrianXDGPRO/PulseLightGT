@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Pulse Light Hub</string>
-    <string name="app_subtitle">Realme GT 5 · Awakening Halo</string>
-    <string name="status_active">Активен</string>
-    <string name="status_ready">Готов</string>
-    <string name="btn_cancel">Отмена</string>
+    <string name="app_name">PulseControl GT3</string>
+    <string name="app_subtitle">realme GT 3 · Awakening Halo</string>
+    <string name="status_active">Activo</string>
+    <string name="status_ready">Listo</string>
+    <string name="btn_cancel">Cancelar</string>
 </resources>

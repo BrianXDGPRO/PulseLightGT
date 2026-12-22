@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.antigravity.pulselight"
+    package="com.pulsecontrol.gt3"
     android:versionCode="11"
     android:versionName="1.7.1">
 
@@ -14,6 +14,7 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
 
     <application
         android:allowBackup="true"
@@ -160,7 +161,7 @@
 
         <service
             android:name=".PulseEngineTileService"
-            android:label="Аудиодвижок"
+            android:label="Motor de audio"
             android:icon="@drawable/ic_qs_engine"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
             android:exported="true">
@@ -171,7 +172,7 @@
 
         <service
             android:name=".PulseGlowTileService"
-            android:label="Свечение"
+            android:label="Brillo fijo"
             android:icon="@drawable/ic_qs_glow"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
             android:exported="true">
@@ -182,7 +183,7 @@
 
         <service
             android:name=".PulseBreatheTileService"
-            android:label="Пульсация"
+            android:label="Pulsación"
             android:icon="@drawable/ic_qs_breathe"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
             android:exported="true">
