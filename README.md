@@ -1,4 +1,4 @@
-# PulseControl GT3
+# PulseLightGT
 
 Aplicación en español para controlar la luz trasera (*Awakening Halo*) del **realme GT 3 (`RMX3709`)** sin root.
 
