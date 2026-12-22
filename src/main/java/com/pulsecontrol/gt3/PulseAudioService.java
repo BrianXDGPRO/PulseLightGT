@@ -300,7 +300,7 @@ public class PulseAudioService extends Service {
             builder = new Notification.Builder(this);
         }
 
-        builder.setContentTitle("PulseControl GT3")
+        builder.setContentTitle("PulseLightGT")
                 .setContentText("Motor de audio activo • Sonido del sistema")
                 .setSmallIcon(R.drawable.ic_qs_engine)
                 .setContentIntent(pendingIntent)

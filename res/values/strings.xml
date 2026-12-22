@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">PulseControl GT3</string>
+    <string name="app_name">PulseLightGT</string>
     <string name="app_subtitle">realme GT 3 · Awakening Halo</string>
     <string name="status_active">Activo</string>
     <string name="status_ready">Listo</string>

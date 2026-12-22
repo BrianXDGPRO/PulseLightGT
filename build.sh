@@ -7,9 +7,9 @@ BUILD_TOOLS="$SDK_DIR/build-tools/36.0.0"
 ANDROID_JAR="$SDK_DIR/platforms/android-35/android.jar"
 KEYSTORE="$HOME/.android/debug.keystore"
 BUILD_DIR="$PROJECT_DIR/build"
-APK_OUT="$BUILD_DIR/PulseControlGT3.apk"
+APK_OUT="$BUILD_DIR/PulseLightGT.apk"
 
-echo "=== Building PulseControl GT3 ==="
+echo "=== Building PulseLightGT ==="
 rm -rf "$BUILD_DIR/gen" "$BUILD_DIR/classes" "$BUILD_DIR/dex" \
        "$BUILD_DIR/compiled_res.zip" "$BUILD_DIR/classes.jar" \
        "$BUILD_DIR/unaligned_unpacked.apk" "$APK_OUT"
